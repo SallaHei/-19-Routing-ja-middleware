@@ -1,0 +1,24 @@
+### Hae kaikki käyttäjät
+GET http://localhost:3000/api/kayttajat
+
+### Lisää käyttäjä
+POST http://localhost:3000/api/kayttajat
+Content-Type: application/json
+
+{
+    "nimi": "Liisa Virtanen",
+    "email": "liisa@example.com"
+}
+
+### Poista käyttäjä ID:llä 2
+DELETE http://localhost:3000/api/kayttajat/2
+
+###
+
+PUT http://localhost:3000/api/kayttajat/1
+Content-Type: application/json
+
+{
+    "nimi": "Matti Virtanen",
+    "email": "matti.virtanen@example.com"
+}
